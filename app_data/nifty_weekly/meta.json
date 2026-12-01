@@ -12,9 +12,9 @@
   "expiry_column": "expiry",
   "price": "ltp",
   "first_day": "2025-01-01",
-  "last_day": "2026-11-03",
-  "trading_days": 452,
-  "expiries": 97,
+  "last_day": "2026-11-30",
+  "trading_days": 469,
+  "expiries": 101,
   "monthly_expiries": 23,
   "holidays_inferred": [
     "2025-02-26",
@@ -44,6 +44,8 @@
     "2026-06-26",
     "2026-09-14",
     "2026-10-02",
-    "2026-10-20"
+    "2026-10-20",
+    "2026-11-10",
+    "2026-11-24"
   ]
 }
