@@ -7,15 +7,15 @@
   "strike_gap": 100,
   "lot_size": 20,
   "sources": [
-    "C:\\Users\\admin\\Desktop\\Rupesh\\sensex_weekly_data\\Sensex_weekly\\src\\data\\SENSEX"
+    "C:\\Users\\admin\\Desktop\\Rupesh\\IchartData_WeeklyFormatData\\src\\data\\SENSEX"
   ],
   "expiry_column": "expiry",
   "price": "ltp",
   "first_day": "2024-09-02",
-  "last_day": "2026-11-13",
-  "trading_days": 543,
-  "expiries": 116,
-  "monthly_expiries": 25,
+  "last_day": "2026-12-02",
+  "trading_days": 555,
+  "expiries": 118,
+  "monthly_expiries": 26,
   "holidays_inferred": [
     "2024-10-02",
     "2024-11-01",
@@ -48,6 +48,7 @@
     "2026-09-14",
     "2026-10-02",
     "2026-10-20",
-    "2026-11-10"
+    "2026-11-10",
+    "2026-11-24"
   ]
 }

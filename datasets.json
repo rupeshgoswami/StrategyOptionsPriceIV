@@ -27,7 +27,7 @@
       "underlying": "SENSEX",
       "contract": "Weekly",
       "label": "SENSEX Weekly",
-      "folder": "C:\\Users\\admin\\Desktop\\Rupesh\\sensex_weekly_data\\Sensex_weekly\\src\\data\\SENSEX",
+      "folder": "C:\\Users\\admin\\Desktop\\Rupesh\\IchartData_WeeklyFormatData\\src\\data\\SENSEX",
       "symbol": "SENSEX",
       "strike_gap": 100,
       "lot_size": 20,
